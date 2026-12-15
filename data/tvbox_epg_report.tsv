@@ -1,9 +1,9 @@
 slug	name	primary_epg_id	selected_source	selected_epg_id	programmes	coverage_utc
 perviy	Первый канал	146	main	146	341	2026-12-20T21:10:00+00:00
 russia1	Россия 1	rossia1	main	711	246	2026-12-20T22:40:00+00:00
-match	Матч ТВ	match-tv	teleguide	2060	154	2026-12-20T20:50:00+00:00
+match	Матч ТВ	match-tv	teleguide	300140	154	2026-12-20T20:50:00+00:00
 ntv	НТВ	162	main	162	353	2026-12-20T21:50:00+00:00
-5kanal	Пятый канал	427	main	427	439	2026-12-20T21:00:00+00:00
+5kanal	Пятый канал	427	iptvx	5kanal-ru-pl7	188	2026-12-20T21:00:00+00:00
 russiak	Россия К	187	main	187	379	2026-12-20T21:45:00+00:00
 russia24	Россия 24	rossia-24	main	1683	769	2026-12-20T21:00:00+00:00
 karusel	Карусель	740	main	740	673	2026-12-20T21:45:00+00:00
@@ -13,7 +13,7 @@ rentv	РЕН ТВ	18	main	18	284	2026-12-20T22:20:00+00:00
 spas	Спас	spas	main	2141	377	2026-12-20T21:05:00+00:00
 sts	СТС	79	main	79	233	2026-12-20T22:50:00+00:00
 domashniy	Домашний	304	main	304	394	2026-12-21T00:05:00+00:00
-tv3	ТВ-3	698	main	698	444	2026-12-20T22:15:00+00:00
+tv3	ТВ-3	698	iptvx	tv3-ru-pl7	185	2026-12-20T22:15:00+00:00
 pyatnica	Пятница!	1003	main	1003	323	2026-12-20T21:00:00+00:00
 zvezda	Звезда	405	teleguide	330	221	2026-12-20T22:50:00+00:00
 mir	Мир	726	main	726	346	2026-12-20T21:00:00+00:00
@@ -28,13 +28,13 @@ setanta_sports_2	Setanta Sports 2	2363	iptvx	setanta-sports-plus	22	2026-12-17T0
 match_arena	Матч! Арена	match-arena	teleguide	100072	158	2026-12-20T21:55:00+00:00
 match_boec	Матч! Боец	match-boets	main	2054	235	2026-12-20T22:00:00+00:00
 match_igra	Матч! Игра	match-igra	main	2050	276	2026-12-20T21:00:00+00:00
-skysportspl	Sky Sports Premier League	4569	iptvx	sky-sports-apl	73	2026-12-17T03:00:00+00:00
+skysportspl	Sky Sports Premier League	4569	main	4569	288	2026-12-17T03:00:00+00:00
 vip_premiere	viju+ Premiere	vip-premiere	teleguide	300114	99	2026-12-20T22:40:00+00:00
 vip_megahit	viju+ Megahit	vip-megahit	teleguide	300115	94	2026-12-20T22:25:00+00:00
 vip_comedy	viju+ Comedy	vip-comedy	teleguide	300116	105	2026-12-20T21:55:00+00:00
 tv1000	viju TV1000	tv1000	teleguide	288	107	2026-12-20T21:50:00+00:00
 tv1000_action	viju TV1000 Action	tv1000-action	teleguide	300047	100	2026-12-20T22:10:00+00:00
-kinopremyera	Кинопремьера	566	teleguide	203	94	2026-12-20T21:40:00+00:00
+kinopremyera	Кинопремьера	566	teleguide	2869	94	2026-12-20T21:40:00+00:00
 amedia_premium	Amedia Premium	1372	main	1372	403	2026-12-20T21:00:00+00:00
 amedia_hit	Amedia Hit	2007	teleguide	1926	213	2026-12-20T21:30:00+00:00
 amedia1	Amedia 1	1371	teleguide	300154	216	2026-12-20T21:10:00+00:00
@@ -43,7 +43,7 @@ kinoxit	Кинохит	542	teleguide	298	89	2026-12-20T21:45:00+00:00
 mujskoe_kino	Мужское кино	muzhskoe-kino	main	1584	170	2026-12-20T22:40:00+00:00
 kinosvidanie	Киносвидание	462	main	462	166	2026-12-20T21:50:00+00:00
 kinosemya	Киносемья	987	main	987	201	2026-12-20T21:15:00+00:00
-kinopokaz	Кинопоказ	2834	teleguide	666	101	2026-12-20T19:55:00+00:00
+kinopokaz	Кинопоказ	2834	iptvx	kinopokaz	86	2026-12-20T21:55:00+00:00
 dom_kino	Дом кино	834	main	834	131	2026-12-20T22:05:00+00:00
 mosfilm	Мосфильм. Золотая коллекция	3357	main	3357	252	2026-12-20T21:25:00+00:00
 rbc	РБК	743	main	743	743	2026-12-20T21:15:00+00:00
@@ -82,7 +82,7 @@ solnce	Солнце	solnce	teleguide	3239	76	2026-12-20T21:10:00+00:00
 russky_roman	Русский роман	russky-roman	teleguide	401	85	2026-12-20T21:55:00+00:00
 russky_detektiv	Русский детектив	russky-detektiv	main	1570	492	2026-12-20T21:05:00+00:00
 kino_tv	Кино ТВ	kino-tv	main	1037	197	2026-12-20T22:15:00+00:00
-yu	Ю	yu	main	898	297	2026-12-20T21:00:00+00:00
+yu	Ю	yu	teleguide	108	168	2026-12-20T21:00:00+00:00
 subbota	Суббота!	super	teleguide	2338	208	2026-12-20T21:00:00+00:00
 national_geographic	National Geographic	national-geographic	iptvx	national-geographic	70	2026-12-17T02:15:00+00:00
 animal_planet	Animal Planet	animal-planet-eu	teleguide	214	191	2026-12-20T21:00:00+00:00
